@@ -1,0 +1,12 @@
+<resources>
+    <style name="KeypadButton">
+        <item name="android:layout_width">70dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">#FB90AA</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">@drawable/clear_btn</item>
+        <item name="android:layout_margin">10dp</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:textSize">34sp</item> <!-- 숫자 기준 -->
+    </style>
+</resources>

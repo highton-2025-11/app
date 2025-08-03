@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/keypad"
+        android:icon="@drawable/ic_keypad"
+        android:title="키패드"/>
+    <item
+        android:id="@+id/recent"
+        android:icon="@drawable/ic_recent"
+        android:title="통화기록"/>
+    <item
+        android:id="@+id/list"
+        android:icon="@drawable/ic_personlist"
+        android:title="연락처"/>
+</menu>
